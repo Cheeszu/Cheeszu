@@ -21,4 +21,4 @@
 |  12 | 25-10-2025  | 08  | Ujian Tengah Seemester  | [UTS](https://drive.google.com/file/d/1OmExdux4E_hnwCfTyzDW53g_u6Cuy2BX/view?usp=sharing) | [Program](https://github.com/Cheeszu/UTS_MobProPrak) |
 |  13 | 05-11-2025  | 09  | Akses Lokasi dengan GPS di Flutter  | [Modul 12]() | [Program](https://github.com/dwiandina08-oss/lokasi_flutter "Template laporan") |
 |  14 | 19-11-2025  | 10  | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API  | [Modul 13]() | [Program](https://github.com/dwiandina08-oss/flutter_crud_api "Template laporan") |
-|  15 | 11-12-2025  | 11  | Ujian Akhir Semester  | [Modul 13]() | [Program](https://github.com/dwiandina08-oss/UAS "Template laporan") |
+|  15 | 11-12-2025  | 11  | Ujian Akhir Semester  | [Modul 13]() | [Program](https://github.com/Cheeszu/UAS_MobProPrak) |
